@@ -126,7 +126,23 @@ Frontend URL: http://localhost:5173
 
 \## Screenshots
 
-Add application screenshots to the `screenshots` folder and display them here.
+### Dashboard
+![Dashboard](frontend/src/screenshot/dashborad.png.png)
+
+### Patients
+![Patients](frontend/src/screenshot/patient.png.png)
+
+### Doctors
+![Doctors](frontend/src/screenshot/doctors.png.png)
+
+### Appointments
+![Appointments](frontend/src/screenshot/apponiment.png.png)
+
+### Billing
+![Billing](frontend/src/screenshot/billing.png.png)
+
+### Medicine Inventory
+![Medicine Inventory](frontend/src/screenshot/medicine.png.png)
 
 
 
@@ -151,4 +167,5 @@ The project uses JSON files to store patient, doctor, appointment, billing, and 
 \## Author
 
 Sakshi Chame
+
 
