@@ -1,0 +1,23 @@
+[
+    {
+        "doctor_id": 201,
+        "name": "Amit",
+        "specialization": "Cardiologist",
+        "phone": "9876543210",
+        "experience": 5
+    },
+    {
+        "doctor_id": 202,
+        "name": "Amit",
+        "specialization": "Cardiologist",
+        "phone": "9876543210",
+        "experience": 5
+    },
+    {
+        "doctor_id": 203,
+        "name": "swapnil mogal",
+        "specialization": "General disease",
+        "phone": "8381030211",
+        "experience": 6.0
+    }
+]

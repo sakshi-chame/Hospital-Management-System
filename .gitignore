@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+tempCodeRunnerFile.py
+.venv/
+venv/
+.env
+
+# React
+node_modules/
+dist/
+dist-ssr/
+
+# Editor
+.vscode/
+.idea/
+
+# Logs
+*.log

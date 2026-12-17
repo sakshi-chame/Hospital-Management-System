@@ -1,0 +1,44 @@
+[
+    {
+        "patient_id": 101,
+        "name": "Rahul",
+        "age": 22,
+        "gender": "Male",
+        "disease": "Fever"
+    },
+    {
+        "patient_id": 102,
+        "name": "priya",
+        "age": 21,
+        "gender": "female",
+        "disease": "Cold"
+    },
+    {
+        "patient_id": 2,
+        "name": "Parth Tathode",
+        "age": 22,
+        "gender": "Male",
+        "disease": "Fever"
+    },
+    {
+        "patient_id": 123,
+        "name": "Sakshi Chame",
+        "age": 22,
+        "gender": "Female",
+        "disease": "Fever but not Fever"
+    },
+    {
+        "patient_id": 5,
+        "name": "Neel",
+        "age": 25,
+        "gender": "Male",
+        "disease": "common cold"
+    },
+    {
+        "patient_id": 6,
+        "name": "sanika",
+        "age": 23,
+        "gender": "Female",
+        "disease": "conjunctivitis"
+    }
+]

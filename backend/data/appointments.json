@@ -1,0 +1,26 @@
+[
+    {
+        "appointment_id": 301,
+        "patient_id": 101,
+        "doctor_id": 201,
+        "date": "2026-12-20",
+        "time": "10:30 AM",
+        "status": "Scheduled"
+    },
+    {
+        "appointment_id": 302,
+        "patient_id": 101,
+        "doctor_id": 201,
+        "date": "2026-12-25",
+        "time": "11:00 AM",
+        "status": "Scheduled"
+    },
+    {
+        "appointment_id": 303,
+        "doctor_id": 203,
+        "patient_id": 5,
+        "date": "2026-12-17",
+        "time": "17:32",
+        "status": "Booked"
+    }
+]

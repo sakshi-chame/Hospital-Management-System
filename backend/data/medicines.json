@@ -1,0 +1,26 @@
+[
+    {
+        "medicine_id": 501,
+        "name": "Paracetamol",
+        "category": "Tablet",
+        "quantity": 100,
+        "price": 5.0,
+        "expiry_date": "2027-12-31"
+    },
+    {
+        "medicine_id": 502,
+        "name": "Vitamin c",
+        "category": "Tablet",
+        "quantity": 50,
+        "price": 10.0,
+        "expiry_date": "2027-12-31"
+    },
+    {
+        "medicine_id": 503,
+        "category": "fever",
+        "price": 100.0,
+        "quantity": 10,
+        "expiry_date": "2026-12-17",
+        "name": "somocold"
+    }
+]
